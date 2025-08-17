@@ -1,0 +1,291 @@
+@font-face {
+    font-family: 'Aboreto';
+    src: url(Fonts/Aboreto-Regular.ttf);
+}
+@font-face {
+    font-family: 'Bungee';
+    src: url(Fonts/BungeeOutline-Regular.ttf);
+}
+@font-face {
+    font-family: 'Aquire';
+    src: url(Fonts/Aquire-Bold.otf);
+}
+*{
+     margin: 0;
+    padding: 10px 0rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    body {
+      margin: 0;
+      color: rgb(251, 191, 145);
+      background-color: #0404048b;
+    }
+    .back-vid{
+    position: fixed;
+    width: 100vw;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    mix-blend-mode:overlay;
+    background-size:cover;
+}
+
+    .header {
+      position: relative;
+      height: 70px;
+      margin-bottom: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(197, 129, 20, 0.836); 
+      box-shadow: 0 5px 10px #72a1de63;
+      border-radius: 50px;
+      z-index: 999;
+    }
+    .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    transition: color 1s;
+    
+}
+
+.nav-links a {
+    text-decoration: none;
+     color: #3e3d44;
+    font-size: 1.2rem;
+    font-weight: 700;
+    transition: 0.3s;
+    margin: 0 10px;
+}
+
+.nav-links a:hover {
+     text-shadow: 0 0 15px black;
+} 
+.logo {
+   display: flex;
+   gap: 2rem;
+    margin-right:40%;
+    color: rgb(255, 217, 0);
+}
+.logo-text{
+  font-size: 1.8rem;
+  font-family: 'Aquire';
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.logo img{
+    width: 70px;
+    border-radius: 50%;   
+}
+.logo span{
+  font-family: 'Aquire';
+}
+a {
+  color: #3e3d44;
+  text-decoration: none;
+}
+    .box-icons{
+    display: flex;
+    gap: 1rem;
+    margin-left: 1rem;
+}
+
+.box-icons p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: #383521;
+    width: 35px;
+    height: 15px;
+    border: 2px solid #303c4a;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.box-icons p:hover{
+    background-color: #6e4630;
+    color: #6f7781;
+    box-shadow: 0 0 15px #040404;
+}
+/* Gradient Animation */
+.gradient{
+    background: linear-gradient(to right,#6A2B09, #efc58e, #c5620b, #6f7781,#c5620b, #6f7781, #6A2B09);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+}
+@keyframes animate-gradient {
+    to{
+        background-position: 200%;
+    }
+}
+
+
+.skills-video-box{
+  top: 5%;
+    position: absolute;
+    left: 35%;
+    z-index: -999;
+    rotate: 90deg;
+}
+
+.skills-video{
+    height: 450px;
+    width: 450px;
+    aspect-ratio: 16/9;
+    z-index: -999;
+}
+
+/* BLUR EFFECT ANIMAION */
+
+.autoBlur{
+    animation: autoBlurAnimation linear both;
+    animation-timeline: view();
+
+}
+@keyframes autoBlurAnimation{
+    0%{
+      z-index: -1;
+        filter: blur(40px);
+    }
+    35%,65%{
+      z-index: -1;
+        filter: blur(0);
+        opacity: 1;
+    }
+    100%{
+      z-index: -1;
+        filter: blur(40px);
+        opacity: 0;
+    }
+}
+    .header-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      color: rgba(255, 255, 255, 1);
+    }
+    .header-content h1 {
+      font-family: 'Acquire';
+      font-size: 30px;
+      font-weight: bold;
+      color: rgb(140, 147, 141);
+      margin: 0;
+    }
+    .content {
+       background:  linear-gradient(
+        to bottom,
+        rgba(205, 180, 67, 0.3),
+        rgba(255, 215, 0, 0.5));
+        color: #295078;
+      text-align: center;
+      max-width: 100%;
+    }
+    .content h2{
+      font-size: 24px;
+      font-weight: bold;
+      color: rgb(140, 147, 141);
+      margin-bottom: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .service {
+     border: 2px solid #fcb861;
+     background-color: #292828da;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #72a1de63;
+      text-align: center;
+    }
+    .service:hover{
+      border: none;
+      transform: scale(1.1);
+      z-index: 2;
+    }
+    .service img {
+      width: 100%;
+      height: 250px;
+      aspect-ratio: 1/1;
+      margin-bottom: 0px;
+      border-radius: 12px;
+      filter: grayscale(50%);
+      mix-blend-mode: lighten;
+    }
+    .service-h3 {
+      font-family:'Acquire';
+      font-size: 18px;
+      font-weight: bold;
+      color:rgb(197, 129, 24);
+      margin: 10px 0;
+    }
+    .service p {
+      font-size: 14px;
+      color: rgb(197, 129, 24);
+    }
+    .service a {
+      display: inline-block;
+      color: rgba(0, 0, 0, 1);
+      text-decoration: none;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    .footer {
+      bottom: 0;
+      background: rgb(61, 57, 51);
+      padding: 20px;
+      color: rgb(176, 116, 11);
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .footer-column {
+      margin: 20px;
+    }
+    .footer-column h3 {
+      font-size: 16px;
+      font-weight: bold;
+      color: rgb(177, 180, 25);
+      margin-bottom: 15px;
+    }
+    .footer-column p, .footer-column a {
+      font-size: 14px;
+      color: rgba(254, 190, 62, 0.8);
+      text-decoration: none;
+      margin: 5px 0;
+    }
+    .footer-column a:hover{
+        color: antiquewhite;
+    }
+    .subscribe {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .subscribe input {
+      padding: 10px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+      width: 200px;
+    }
+    .subscribe button {
+      background: rgb(140, 147, 141);
+      color: #643a02db;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+    .social-icons{
+      font-size: 2rem;
+      color: #6f7781;
+    }
